@@ -1,1 +1,1 @@
-![Screenshots](http://www.hockey.maweb.eu/other/githubSKJ1.gif)
+![Screenshots](http://hockey.maweb.eu/other/githubSKJ1.gif)
